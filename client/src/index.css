@@ -1,0 +1,75 @@
+:root {
+  --dark-primary: #010736;
+  --primary: #0d1c42;
+  --light-primary: #22396f;
+  --white: #fcf1d0;
+
+  --shadow: 0 1px 2px #ffffff40 inset, 0 2px 4px #00000030, 0 4px 8px #00000015;
+  --depth:
+    0 2px 4px #00000030 inset, 0 4px 8px #00000015 inset, 0 1px 2px #ffffff40;
+}
+
+@font-face {
+  font-family: Montserrat;
+  src: url(/fonts/montserrat.ttf);
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Montserrat;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  font-family: Montserrat;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  background: var(--dark-primary);
+  color: var(--white);
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+p {
+  margin: 0;
+}
+
+#root {
+  width: 85%;
+  height: 80vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 32px;
+}
+
+.main-button {
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+
+  background: var(--light-primary);
+  color: hsl(0, 0%, 90%);
+
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  #root {
+    height: 90vh;
+
+    flex-direction: column;
+    row-gap: 32px;
+  }
+}
