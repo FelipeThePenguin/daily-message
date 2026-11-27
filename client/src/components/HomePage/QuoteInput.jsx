@@ -1,5 +1,6 @@
 import axios from "axios";
 import { useState } from "react";
+import { Link } from "react-router";
 import "./QuoteInput.css";
 
 export default function QuoteInput() {
@@ -89,6 +90,7 @@ export default function QuoteInput() {
         })}
       </div>
       <div className="bottom-row">
+        <Link to="/edit"><button className="enter-button">Go to Edit</button></Link>
         <button className="enter-button" onClick={createQuoteInput}>
           +
         </button>
